@@ -4,9 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=hi" alt="Typing introduction" />
 </p>
 
-
-<img src="https://i.pinimg.com/originals/64/72/36/647236fc1c3aec4ac575c4ed5a8ca524.gif" alt="Banner" width="100%" />
-
 ## 📌 About Me
 - 🎮 Indie Game Developer | 💻 Software Developer
 - I'm passionate about game development and software development. I enjoy creating games, exploring new technologies, and turning ideas into projects.
