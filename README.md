@@ -1,6 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Mehmet%20Selim%20Y%C4%B1ld%C4%B1r%C4%B1m&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Developer%2C%20%7C%20Game%20Developer%20%7C%20Indie%20Game%20Developer&descSize=18&descAlignY=55&textBg=false"/>
 
- Free Palestine 🇵🇸
+ Free Palestine
+ <img width="640" height="359" alt="resized_a7562-2155f711bayrak3" src="https://github.com/user-attachments/assets/a7ee8207-11a3-40b1-86f6-26fa8e68a058" />
+
 
 ## 📌 About Me
 - 🎮 Indie Game Developer | 💻 Software Developer
