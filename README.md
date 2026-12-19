@@ -4,11 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=hi" alt="Typing introduction" />
 </p>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=MehmetSelimYildirim">
-    <img src="https://komarev.com/ghpvc/?username=MehmetSelimYildirim&label=Profile%20views&color=00FFFF&style=flat-square" alt="MehmetSelimYildirim's profile views" />
-  </a>
-</p>
 
 <img src="https://i.pinimg.com/originals/64/72/36/647236fc1c3aec4ac575c4ed5a8ca524.gif" alt="Banner" width="100%" />
 
