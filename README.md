@@ -7,7 +7,7 @@
 ## 📌 About Me
 - 🎮 Indie Game Developer | 💻 Software Developer
 - I'm passionate about game development and software development. I enjoy creating games, exploring new technologies, and turning ideas into projects.
-- Always learning, always building. 🚀
+- Always learning, always building. 🚀🚀
 
 
 ## 🧠 My Focus Areas
