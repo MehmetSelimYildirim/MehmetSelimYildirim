@@ -1,5 +1,3 @@
-<img width="350" height="165" alt="github-readme-stats-eight-theta vercel" src="https://github.com/user-attachments/assets/79006ada-cc1c-440e-96ac-1a6cb329ae97" />
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Mehmet%20Selim%20Y%C4%B1ld%C4%B1r%C4%B1m&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Developer%2C%20%7C%20Game%20Developer%20%7C%20Indie%20Game%20Developer&descSize=18&descAlignY=55&textBg=false"/>
 
 ## 📌 About Me
 - 🎮 Indie Game Developer | 💻 Software Developer
@@ -18,14 +16,6 @@
 - 🎨 3D Game Design
 
 
-## 🛠️ Languages & Tools
-<p align="center">
-  <a href="https://github.com/MehmetSelimYildirim">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MehmetSelimYildirim&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
 
 
       <svg
